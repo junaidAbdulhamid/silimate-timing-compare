@@ -1,0 +1,11 @@
+{
+  "design": "desktop-clock-counter",
+  "corner": "slow",
+  "mode": "functional",
+  "constraints_id": "clock-r1",
+  "unit": "ns",
+  "paths": [
+    {"start": "count_reg/Q", "end": "display_reg/D", "check": "setup", "slack": "0.025"},
+    {"start": "tick_reg/Q", "end": "count_reg/D", "check": "setup", "slack": "-0.030"}
+  ]
+}

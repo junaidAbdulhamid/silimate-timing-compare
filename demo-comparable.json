@@ -1,0 +1,22 @@
+{
+  "status": "comparable",
+  "unit": "ps",
+  "paths": [
+    {
+      "start": "count_reg/Q",
+      "end": "display_reg/D",
+      "check": "setup",
+      "baseline_slack": "20",
+      "candidate_slack": "25",
+      "delta": "5"
+    },
+    {
+      "start": "tick_reg/Q",
+      "end": "count_reg/D",
+      "check": "setup",
+      "baseline_slack": "-80",
+      "candidate_slack": "-30",
+      "delta": "50"
+    }
+  ]
+}
